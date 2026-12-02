@@ -1,0 +1,23 @@
+{
+  "workflow-hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./hooks/tier-check-agy.js",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|call_mcp_tool|.*create_pull_request|.*push_files|.*create_or_update_file|.*create_branch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/scrub-guard-agy.js",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

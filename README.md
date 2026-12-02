@@ -169,6 +169,7 @@ denylist.
 | Guide | Covers |
 |-------|--------|
 | [Saved workflows](docs/workflows.md) | Arguments, results, review design, effort and fallback |
+| [Antigravity build](docs/antigravity.md) | Installing and running the plugin in Antigravity (`agy`) |
 | [Status line](docs/status-line.md) | Setup, segments, the extra-usage opt-in |
 | [Settings and permissions](docs/settings.md) | Permissions, hooks, recommended configuration |
 | [Troubleshooting](docs/troubleshooting.md) | Common problems and fixes |
