@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- 12.5% outer margin (16px) on all sides; high contrast on light & dark backgrounds -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <!-- Three tiered workflow nodes: Plan -> Implement -> Verify -->
+  <circle cx="40" cy="42" r="9" fill="#38BDF8"/>
+  <circle cx="88" cy="42" r="9" fill="#818CF8"/>
+  <circle cx="64" cy="86" r="10" fill="#34D399"/>
+  <path d="M49 42H79" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M45 50L58 76" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M83 50L70 76" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M59.5 86L62.8 89.3L69 83" stroke="#0F172A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

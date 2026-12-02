@@ -344,4 +344,4 @@ if (require.main === module) {
   process.exit(0);
 }
 
-module.exports = { classifyTool, decide, argValue, commandDir, driverDenial, MCP_PUBLISH };
+module.exports = { classifyTool, decide, argValue, commandDir, driverDenial, MCP_PUBLISH, run };
