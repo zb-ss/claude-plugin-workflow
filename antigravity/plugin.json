@@ -1,0 +1,17 @@
+{
+  "name": "workflow",
+  "displayName": "Workflow Orchestrator",
+  "version": "1.0.0",
+  "description": "Tiered role agents and dynamic workflows for planning, implementing, and reviewing code with evidence-backed verifiers, browser checks, demo recording, and a public-repo scrub gate.",
+  "author": {
+    "name": "zb-ss"
+  },
+  "homepage": "https://github.com/zb-ss/claude-plugin-workflow",
+  "repository": "https://github.com/zb-ss/claude-plugin-workflow",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "/do Plan and implement a rate limiter for the login endpoint",
+    "/review Review my uncommitted changes and verify blocking findings",
+    "/verify Run build, type, lint, test, and security checks on current changes"
+  ]
+}
